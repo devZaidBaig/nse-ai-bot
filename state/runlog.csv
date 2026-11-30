@@ -78,3 +78,4 @@ time_ist,trigger,mode,exit_code,last_line
 2026-11-28 00:40,schedule,decide,0,"[decide] latest data is 2026-11-27 — NSE closed today (holiday). Skipping."
 2026-11-28 00:43,schedule,decide,0,"[decide] latest data is 2026-11-27 — NSE closed today (holiday). Skipping."
 2026-11-28 01:10,schedule,decide,0,"[decide] latest data is 2026-11-27 — NSE closed today (holiday). Skipping."
+2026-11-30 15:14,push,decide,0,"📰 ADANIENT news +0.14: Hyperscaler lock-ins leave Indian enterprises competing for scarce data center space"

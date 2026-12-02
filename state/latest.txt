@@ -1,12 +1,12 @@
-📈 *NSE AI bot* — 2026-12-01
-Value ₹10,331  (today +0.14%, total +3.31% vs NIFTY +10.83%)
+📈 *NSE AI bot* — 2026-12-02
+Value ₹10,188  (today -1.39%, total +1.88% vs NIFTY +9.28%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  +3.6%
+ • TMPV ×15  +0.4%
  • SHRIRAMFIN ×3  -0.1%
- • ADANIENT ×1  -0.1%
+ • ADANIENT ×1  -0.9%
 Next review of picks: around 25 Dec
-📰 TMPV news +0.62: Tata Motors PV sales grow 5%, EV sales double
-📰 SHRIRAMFIN news +0.40: A ¥48-per-share interim dividend comes with higher half-year pretax profit at Mitsubishi U
-📰 ADANIENT news +0.27: Adani Group stocks today, December 1: Adani Green falls 4.71%, Adani Energy down 3.51%, Ad
+📰 TMPV news +0.78: Tata Motors PV domestic sales up 5% to 57,436 units in November
+📰 SHRIRAMFIN news +0.24: Foreign Investors Backed These Winners This Year, and Cupid Shares Soared 405% as Their St
+📰 ADANIENT news +0.30: Adani Enterprises, Adani Total Gas gain up to 3% as Gautam Adani outlines plans for major 

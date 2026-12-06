@@ -5,3 +5,4 @@ date,model,promoted,oos_ic,holdout_total_return_pct,holdout_nifty_return_pct,hol
 2026-11-13,price+world · P2,False,0.0467,3.37,-2.84,0.29,-14.23,False
 2026-11-20,price+world · P2,False,0.0351,9.64,-1.49,0.64,-17.15,False
 2026-11-27,price+world · P2,False,0.035,7.68,-2.32,0.54,-17.83,False
+2026-12-04,price+world · P2,False,0.0617,-4.94,-1.29,-0.24,-17.82,False

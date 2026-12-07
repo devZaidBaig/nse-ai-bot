@@ -1,13 +1,12 @@
-📈 *NSE AI bot* — 2026-12-04
-Value ₹10,067  (today -0.10%, total +0.67% vs NIFTY +9.77%)
+📈 *NSE AI bot* — 2026-12-07
+Value ₹10,053  (today -0.14%, total +0.53% vs NIFTY +10.23%)
 Cash ₹853
 No trades today.
 Holding:
  • TMPV ×15  -1.2%
- • SHRIRAMFIN ×3  -2.6%
- • ADANIENT ×1  -0.5%
+ • SHRIRAMFIN ×3  -2.8%
+ • ADANIENT ×1  -0.8%
 Next review of picks: around 25 Dec
-📰 SHRIRAMFIN news +0.16: Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth
-📰 ADANIENT news -0.11: Karnataka High Court Quashes Fresh FIR Against Adani Enterprises in 16-Year-Old Belekeri I
-
-🗓️ *Weekly recap*: -0.57% this week, 0 trades. All-time: 2 closed trades, 100% winners, fees ₹56.
+📰 TMPV news +0.46: After Mahindra, Kia cars to get expensive: Vehicle prices to rise by up to 2% from 1 Jan 2
+📰 SHRIRAMFIN news +0.21: L&T Finance Q2FY27 Results: Retail disbursements up 27% YoY to ₹24,000 crore
+📰 ADANIENT news +0.52: Crude Oil Futures Rise on Positive Global Trends

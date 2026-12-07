@@ -94,3 +94,4 @@ time_ist,trigger,mode,exit_code,last_line
 2026-12-04 23:50,schedule,decide,0,"[decide] already ran for 2026-12-04. Skipping."
 2026-12-04 23:59,schedule,decide,0,"[decide] already ran for 2026-12-04. Skipping."
 2026-12-05 00:58,schedule,decide,0,"[decide] latest data is 2026-12-04 — NSE closed today (holiday). Skipping."
+2026-12-07 15:14,push,decide,0,"📰 ADANIENT news +0.52: Crude Oil Futures Rise on Positive Global Trends"

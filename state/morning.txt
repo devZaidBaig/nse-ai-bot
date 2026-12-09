@@ -1,2 +1,2 @@
-🌅 *NSE AI bot* — morning news check 08 Dec
- • ADANIENT: news tone -0.3σ vs its normal, attention -2.2
+🌅 *NSE AI bot* — morning news check 09 Dec
+ • ADANIENT: news tone -0.2σ vs its normal, attention -2.1

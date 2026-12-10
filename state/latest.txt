@@ -1,12 +1,12 @@
-📈 *NSE AI bot* — 2026-12-09
-Value ₹9,978  (today -0.86%, total -0.22% vs NIFTY +10.54%)
+📈 *NSE AI bot* — 2026-12-10
+Value ₹9,948  (today -0.31%, total -0.52% vs NIFTY +9.80%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  -1.4%
- • SHRIRAMFIN ×3  -1.5%
- • ADANIENT ×1  -4.7%
+ • TMPV ×15  -1.8%
+ • SHRIRAMFIN ×3  -2.2%
+ • ADANIENT ×1  -4.5%
 Next review of picks: around 25 Dec
-📰 TMPV news +0.02: Sudden change of guard at Godrej Consumer sends shares tumbling
-📰 SHRIRAMFIN news +0.14: 4 small lenders with 30%+ loan growth. One trades at book value with profit up 41.4%
-📰 ADANIENT news +0.05: Adani Enterprises shares decline 2% on NCD issue opening day; here's how other Group stock
+📰 TMPV news +0.06: Most Tata stocks end lower after Tata Sons Chairman Chandrasekaran's exit announcement
+📰 SHRIRAMFIN news +0.31: 4 small lenders with 30%+ loan growth. One trades at book value with profit up 41.4%
+📰 ADANIENT news +0.02: Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4%

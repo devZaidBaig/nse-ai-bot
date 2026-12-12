@@ -110,3 +110,4 @@ time_ist,trigger,mode,exit_code,last_line
 2026-12-11 08:23,schedule,decide,0,"[decide] latest data is 2026-12-10 — NSE closed today (holiday). Skipping."
 2026-12-11 08:26,schedule,decide,0,"[decide] latest data is 2026-12-10 — NSE closed today (holiday). Skipping."
 2026-12-11 09:22,schedule,decide,0,"🗓️ *Weekly recap*: -1.37% this week; 0 trades. All-time: 2 closed trades; 100% winners; fees ₹56."
+2026-12-12 08:20,schedule,decide,0,"[decide] latest data is 2026-12-11 — NSE closed today (holiday). Skipping."

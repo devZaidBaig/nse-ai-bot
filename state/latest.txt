@@ -1,14 +1,12 @@
-📈 *NSE AI bot* — 2026-12-11
-Value ₹9,930  (today -0.18%, total -0.70% vs NIFTY +9.44%)
+📈 *NSE AI bot* — 2026-12-14
+Value ₹9,927  (today -0.03%, total -0.73% vs NIFTY +10.28%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  -1.5%
- • SHRIRAMFIN ×3  -2.1%
- • ADANIENT ×1  -5.7%
+ • TMPV ×15  -0.4%
+ • SHRIRAMFIN ×3  -3.2%
+ • ADANIENT ×1  -6.3%
 Next review of picks: around 25 Dec
-📰 TMPV news +0.18: Most Tata stocks end lower after Tata Sons Chairman Chandrasekaran's exit announcement
-📰 SHRIRAMFIN news +0.09: Diwali Lifts Two-Wheeler Sales 46% while Truck Rentals Stabilise and EV Sales Hold Firm: S
-📰 ADANIENT news -0.12: Adani group stocks trade weak; Energy Solutions, Green Energy fall up to 4%
-
-🗓️ *Weekly recap*: -1.37% this week, 0 trades. All-time: 2 closed trades, 100% winners, fees ₹56.
+📰 TMPV news +0.33: Indian Share Market Live: Sensex Rises Over 700 Points as Nifty Nears 25,900
+📰 SHRIRAMFIN news +0.39: Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth
+📰 ADANIENT news +0.04: Reliance, Adani group expand coal footprint amid India's energy push

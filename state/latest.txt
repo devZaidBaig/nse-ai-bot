@@ -1,12 +1,11 @@
-📈 *NSE AI bot* — 2026-12-15
-Value ₹9,939  (today +0.12%, total -0.61% vs NIFTY +10.64%)
+📈 *NSE AI bot* — 2026-12-16
+Value ₹9,874  (today -0.65%, total -1.26% vs NIFTY +9.90%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  -0.1%
+ • TMPV ×15  -1.3%
  • SHRIRAMFIN ×3  -3.2%
- • ADANIENT ×1  -6.3%
+ • ADANIENT ×1  -7.1%
 Next review of picks: around 25 Dec
-📰 TMPV news +0.03: KPIT Technologies Q1FY27 revenue rises 8.9% as European headwinds bite
-📰 SHRIRAMFIN news +0.37: Shriram Finance raises FD rates by up to 40 bps, offers 8.75% to seniors
-📰 ADANIENT news +0.14: Birla Plans $1.5 Billion Cement Boost as Adani Fight Intensifies
+📰 TMPV news +0.16: Tata Motors PV’s JLR Derives 30% of Revenue From the US; Can Chinese Auto Restrictions Str
+📰 ADANIENT news +0.17: Birla Plans $1.5 Billion Cement Boost as Adani Fight Intensifies

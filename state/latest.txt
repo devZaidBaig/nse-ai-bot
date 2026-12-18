@@ -1,18 +1,14 @@
-📈 *NSE AI bot* — 2026-12-17
-Value ₹9,683  (today -1.93%, total -3.17% vs NIFTY +9.39%)
+📈 *NSE AI bot* — 2026-12-18
+Value ₹9,696  (today +0.13%, total -3.04% vs NIFTY +10.06%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  -3.3%
- • SHRIRAMFIN ×3  -5.6%
- • ADANIENT ×1  -8.8%
+ • TMPV ×15  -2.6%
+ • SHRIRAMFIN ×3  -5.9%
+ • ADANIENT ×1  -8.9%
 Next review of picks: around 25 Dec
-📰 TMPV news +0.33: Tata Motors PV shares in focus as company to invest ₹4,000 crore in new plant; stock down 
-📰 SHRIRAMFIN news -0.15: Stock Of The Day 
+📰 TMPV news +0.26: Tata Motors PV shares in focus as company to invest ₹4,000 crore in new plant; stock down 
+📰 SHRIRAMFIN news +0.03: Shriram Finance, Vedanta Aluminium to gain in index shuffle
+📰 ADANIENT news -0.05: Adani Green, Adani Energy, Adani Enterprises shares: Group stocks soar up to 3.6% despite 
 
-Buy HDFC Bank Futures:
-SL 865 Tgt 883, 890, 898
-FIIs favourite stock
-
-B
-📰 ADANIENT news +0.08: Birla Plans $1.5 Billion Cement Boost as Adani Fight Intensifies
+🗓️ *Weekly recap*: -2.35% this week, 0 trades. All-time: 2 closed trades, 100% winners, fees ₹56.

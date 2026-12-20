@@ -39,12 +39,12 @@
   "w_gbm": 0.6
  },
  "news_exit": null,
- "trained_at": "2026-12-13 10:51",
+ "trained_at": "2026-12-20 10:51",
  "holdout": {
-  "total_return_pct": 5.9,
-  "nifty_return_pct": 0.09,
-  "sharpe": 0.45,
-  "max_drawdown_pct": -13.59
+  "total_return_pct": 10.52,
+  "nifty_return_pct": -0.34,
+  "sharpe": 0.66,
+  "max_drawdown_pct": -15.7
  },
- "oos_ic": 0.0264
+ "oos_ic": 0.0273
 }

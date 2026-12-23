@@ -1,12 +1,12 @@
-📈 *NSE AI bot* — 2026-12-22
-Value ₹9,443  (today -0.97%, total -5.57% vs NIFTY +8.47%)
+📈 *NSE AI bot* — 2026-12-23
+Value ₹9,482  (today +0.41%, total -5.18% vs NIFTY +8.50%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  -5.4%
- • SHRIRAMFIN ×3  -6.5%
- • ADANIENT ×1  -13.8%
+ • TMPV ×15  -4.3%
+ • SHRIRAMFIN ×3  -6.0%
+ • ADANIENT ×1  -14.5%
 Next review of picks: around 25 Dec
-📰 TMPV news -0.04: Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month
-📰 SHRIRAMFIN news +0.01: BHEL Share Price Edges Lower on Monday; Stock Joins BSE 100 and Sensex Next 50 Indices
-📰 ADANIENT news -0.37: Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity ch
+📰 TMPV news -0.37: Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month
+📰 SHRIRAMFIN news +0.08: Shriram Finance shares slip nearly 2% to close at Rs 866.90
+📰 ADANIENT news -0.50: Adani Enterprises shares fall 4.5% after about Rs 11,000-crore block deals; 3.5% equity ch

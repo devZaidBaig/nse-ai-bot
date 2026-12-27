@@ -1,10 +1,10 @@
-# Training report — 2026-12-20 10:51 IST
+# Training report — 2026-12-27 10:49 IST
 
-Data 2018-12-18 → 2026-12-18. Training/evaluation years 2021-06-18 → 2025-12-18; **holdout (never used for choices) 2025-12-18 → 2026-12-18**.
+Data 2018-12-24 → 2026-12-24. Training/evaluation years 2021-06-24 → 2025-12-24; **holdout (never used for choices) 2025-12-24 → 2026-12-24**.
 
 Usable factors: base 19, macro 15, sector 4, news 6, world 8, finbert 0
 
-## Decision: kept current model **champion: price+world · P2**
+## Decision: ✅ promoted **price · P2**
 
 News-exit rule: **off**
 
@@ -12,10 +12,10 @@ News-exit rule: **off**
 
 | Setup | Train return | Train Sharpe | Holdout return | NIFTY (holdout) | Holdout Sharpe | Holdout max DD | OOS IC |
 |---|---|---|---|---|---|---|---|
-| champion: price+world · P2 | +122.3% | 0.93 | +10.5% | -0.3% | 0.66 | -15.7% | 0.0273 |
-| price+macro · P1 | +140.1% | 0.99 | -13.4% | -0.3% | -0.86 | -23.91% | 0.0401 |
-| price+macro+sector+news · P2 | +320.6% | 1.65 | -9.9% | -0.3% | -0.63 | -17.42% | 0.0371 |
-| price+macro · P2 | +190.9% | 1.17 | -0.2% | -0.3% | 0.08 | -20.72% | 0.0355 |
+| champion: price+world · P2 | +122.4% | 0.94 | -1.6% | -3.3% | -0.01 | -17.87% | 0.0195 |
+| price · P2 | +164.5% | 1.11 | +6.1% | -3.3% | 0.41 | -16.41% | 0.0306 |
+| price+world · P2 | +122.4% | 0.94 | -1.6% | -3.3% | -0.01 | -17.87% | 0.0195 |
+| price · P1 | +48.0% | 0.49 | -6.7% | -3.3% | -0.33 | -17.53% | 0.0185 |
 
 ## Walk-forward out-of-sample skill (training years, refit quarterly)
 
@@ -23,20 +23,20 @@ IC = rank correlation between the model's scores and next-month excess returns (
 
 | Setup | OOS IC | t-stat | Top-3 picks' excess return / month | Months |
 |---|---|---|---|---|
-| price+macro · P1 | 0.0401 | 1.80 | +1.19% | 52 |
-| price+macro+sector+news · P2 | 0.0371 | 1.53 | +0.89% | 52 |
-| price+macro · P2 | 0.0355 | 1.50 | +1.08% | 52 |
-| price+news · P1 | 0.0335 | 1.27 | +0.62% | 52 |
-| price+macro+sector+news · P1 | 0.0323 | 1.48 | +1.09% | 52 |
-| price+news · P2 | 0.0307 | 1.08 | +0.80% | 52 |
-| price+macro+sector · P1 | 0.0296 | 1.33 | +0.98% | 52 |
-| price+world · P1 | 0.0267 | 1.05 | +0.91% | 52 |
-| price · P1 | 0.0245 | 0.95 | +0.62% | 52 |
-| price+macro · P3 | 0.0241 | 1.17 | +0.56% | 52 |
-| everything · P1 | 0.0192 | 0.80 | +0.30% | 52 |
-| price+news · P3 | 0.0186 | 0.74 | +0.31% | 52 |
-| price+macro+sector+news · P3 | 0.0167 | 0.72 | +0.21% | 52 |
-| price+sector · P1 | -0.0002 | -0.01 | +0.18% | 52 |
+| price · P2 | 0.0306 | 1.16 | -0.34% | 52 |
+| price+world · P2 | 0.0195 | 0.74 | +0.15% | 52 |
+| price · P1 | 0.0185 | 0.70 | -0.04% | 52 |
+| price+world · P1 | 0.0153 | 0.60 | -0.08% | 52 |
+| price+macro+sector · P1 | 0.0145 | 0.70 | -0.10% | 52 |
+| price+sector · P1 | 0.0135 | 0.51 | -0.16% | 52 |
+| price+news · P1 | 0.0109 | 0.48 | -0.11% | 52 |
+| price+macro+sector+news · P1 | 0.0082 | 0.36 | +0.68% | 52 |
+| price+macro+sector · P2 | 0.0069 | 0.28 | -0.48% | 52 |
+| price+macro · P1 | 0.0048 | 0.21 | +0.23% | 52 |
+| price+macro+sector · P3 | 0.0040 | 0.19 | +0.32% | 52 |
+| price · P3 | 0.0008 | 0.04 | -0.38% | 52 |
+| price+world · P3 | 0.0005 | 0.02 | +0.42% | 52 |
+| everything · P1 | -0.0185 | -0.75 | +0.39% | 52 |
 
 ## Factor tests (monthly IC vs next-month excess return)
 
@@ -44,58 +44,58 @@ IC = rank correlation between the model's scores and next-month excess returns (
 
 | Factor | Group | IC (train) | t (train) | % months positive | IC (holdout) |
 |---|---|---|---|---|---|
-| drawdown_252 | base | -0.0694 | -2.43 | 40% | -0.0144 |
-| tilt_us10y | macro | 0.0527 | 1.98 | 58% | 0.0267 |
-| rel_sector_63 | sector | -0.0376 | -1.80 | 37% | -0.0092 |
-| n_tone_x_attn | news | 0.0428 | 1.79 | 59% | -0.0812 |
-| rank_ret_63 | base | -0.0523 | -1.73 | 37% | -0.0482 |
-| ret_63 | base | -0.0523 | -1.73 | 37% | -0.0482 |
-| dist_sma50 | base | -0.0419 | -1.56 | 44% | -0.0413 |
-| rank_n_tone_shock | news | 0.0360 | 1.47 | 60% | -0.0228 |
-| n_tone_shock | news | 0.0360 | 1.47 | 60% | -0.0228 |
-| rel_sector_21 | sector | -0.0304 | -1.42 | 38% | -0.0181 |
-| tilt_gold | macro | -0.0344 | -1.37 | 50% | 0.1250 |
-| dist_sma200 | base | -0.0424 | -1.36 | 38% | -0.0226 |
-| tilt_dxy | macro | 0.0364 | 1.30 | 60% | 0.0016 |
-| rsi_14 | base | -0.0323 | -1.23 | 42% | -0.0426 |
-| rank_sector_mom | sector | -0.0412 | -1.19 | 46% | -0.0431 |
-| sector_mom_63 | sector | -0.0412 | -1.19 | 46% | -0.0431 |
-| n_tone | news | 0.0279 | 1.19 | 54% | -0.0479 |
-| ret_126 | base | -0.0377 | -1.17 | 38% | 0.0030 |
-| tilt_spx | macro | 0.0295 | 1.08 | 60% | 0.0686 |
-| tilt_brent | macro | -0.0281 | -0.99 | 46% | 0.0642 |
-| n_attn | news | 0.0250 | 0.96 | 58% | -0.0024 |
-| ret_21 | base | -0.0210 | -0.81 | 46% | -0.0604 |
-| rank_ret_21 | base | -0.0210 | -0.81 | 46% | -0.0604 |
-| ret_5 | base | 0.0157 | 0.66 | 58% | -0.1333 |
-| vol_63 | base | 0.0101 | 0.33 | 56% | 0.0659 |
-| n_tone_21 | news | 0.0063 | 0.25 | 46% | -0.0609 |
-| vol_21 | base | 0.0052 | 0.18 | 56% | 0.0123 |
-| rank_vol_21 | base | 0.0052 | 0.18 | 56% | 0.0123 |
-| mom_12_1 | base | 0.0047 | 0.15 | 50% | -0.0253 |
-| rank_mom_12_1 | base | 0.0047 | 0.15 | 50% | -0.0253 |
+| drawdown_252 | base | -0.0593 | -2.04 | 40% | -0.0409 |
+| rel_sector_63 | sector | -0.0390 | -1.58 | 40% | -0.0340 |
+| rank_ret_63 | base | -0.0471 | -1.49 | 42% | -0.0614 |
+| ret_63 | base | -0.0471 | -1.49 | 42% | -0.0614 |
+| ret_126 | base | -0.0421 | -1.32 | 38% | -0.0545 |
+| rank_vol_21 | base | 0.0313 | 1.24 | 52% | -0.0290 |
+| vol_21 | base | 0.0313 | 1.24 | 52% | -0.0290 |
+| vol_63 | base | 0.0345 | 1.24 | 60% | 0.0355 |
+| n_tone_shock | news | 0.0267 | 1.13 | 52% | -0.0051 |
+| rank_n_tone_shock | news | 0.0267 | 1.13 | 52% | -0.0051 |
+| tilt_brent | macro | -0.0373 | -1.10 | 42% | -0.0489 |
+| dist_sma200 | base | -0.0316 | -0.98 | 38% | -0.0523 |
+| ret_10 | base | 0.0215 | 0.88 | 58% | -0.0990 |
+| rel_sector_21 | sector | -0.0191 | -0.85 | 42% | -0.0502 |
+| beta_mkt | macro | 0.0246 | 0.75 | 62% | 0.0615 |
+| tilt_gold | macro | 0.0201 | 0.73 | 56% | 0.0234 |
+| sector_mom_63 | sector | -0.0232 | -0.70 | 48% | -0.0723 |
+| rank_sector_mom | sector | -0.0232 | -0.70 | 48% | -0.0723 |
+| n_tone | news | 0.0170 | 0.64 | 48% | -0.0443 |
+| tilt_us10y | macro | -0.0153 | -0.58 | 38% | -0.0946 |
+| n_tone_x_attn | news | 0.0142 | 0.56 | 51% | -0.0533 |
+| tilt_spx | macro | 0.0171 | 0.54 | 56% | -0.0059 |
+| tilt_indiavix | macro | -0.0133 | -0.53 | 50% | 0.0194 |
+| dist_sma50 | base | -0.0134 | -0.49 | 48% | -0.0698 |
+| volume_ratio | base | 0.0100 | 0.49 | 52% | 0.0549 |
+| tilt_usdinr | macro | -0.0103 | -0.46 | 48% | -0.0703 |
+| rank_mom_12_1 | base | 0.0134 | 0.43 | 48% | -0.0117 |
+| mom_12_1 | base | 0.0134 | 0.43 | 48% | -0.0117 |
+| rsi_14 | base | -0.0093 | -0.36 | 50% | -0.0572 |
+| tilt_dxy | macro | 0.0094 | 0.34 | 52% | -0.0591 |
 
 ## News event study (sudden very negative / positive company news with an attention spike)
 
 | Period | Bad-news events | Their next-month excess return | t | Good-news events | Excess | t |
 |---|---|---|---|---|---|---|
-| Training (tone shock + attention spike) | 220 | 0.03% | 0.04 | 128 | 0.88% | 1.78 |
-| Holdout (tone shock + attention spike) | 36 | -2.16% | -2.35 | 29 | 0.79% | 0.71 |
-| Training (tone shock alone, monthly) | 82 | 0.61% | 0.74 | 77 | -0.73% | -1.07 |
-| Holdout (tone shock alone, monthly) | 13 | 2.09% | 1.53 | 8 | -0.14% | -0.07 |
+| Training (tone shock + attention spike) | 219 | 0.02% | 0.04 | 127 | 0.83% | 1.68 |
+| Holdout (tone shock + attention spike) | 34 | -2.02% | -2.09 | 29 | 0.79% | 0.71 |
+| Training (tone shock alone, monthly) | 63 | -0.64% | -0.52 | 72 | 0.36% | 0.58 |
+| Holdout (tone shock alone, monthly) | 7 | 2.37% | 1.77 | 14 | 2.92% | 1.13 |
 
 ## World/India news mood vs NIFTY's next month
 
 | News topic (21-day tone z-score) | Correlation | t | Months |
 |---|---|---|---|
-| w_india_econ_z | -0.107 | -0.85 | 64 |
-| w_rbi_z | -0.022 | -0.17 | 64 |
-| w_india_mkt_z | -0.01 | -0.08 | 64 |
-| w_fed_z | -0.054 | -0.42 | 64 |
-| w_oil_z | 0.055 | 0.43 | 64 |
-| w_tariff_z | 0.205 | 1.65 | 64 |
-| w_conflict_z | -0.023 | -0.18 | 64 |
-| w_mood | 0.01 | 0.08 | 64 |
+| w_india_econ_z | -0.099 | -0.78 | 64 |
+| w_rbi_z | 0.097 | 0.77 | 64 |
+| w_india_mkt_z | 0.058 | 0.46 | 64 |
+| w_fed_z | -0.024 | -0.19 | 64 |
+| w_oil_z | -0.011 | -0.09 | 64 |
+| w_tariff_z | 0.163 | 1.3 | 64 |
+| w_conflict_z | -0.218 | -1.76 | 64 |
+| w_mood | -0.008 | -0.07 | 64 |
 
 Used as model factors only if the walk-forward tests above favour them; not used for market timing (too few independent months to trust a timing rule).
 

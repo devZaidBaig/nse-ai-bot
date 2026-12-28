@@ -152,3 +152,4 @@ time_ist,trigger,mode,exit_code,last_line
 2026-12-25 22:24,schedule,decide,0,"[decide] latest data is 2026-12-24 — NSE closed today (holiday). Skipping."
 2026-12-25 22:54,schedule,decide,0,"[decide] latest data is 2026-12-24 — NSE closed today (holiday). Skipping."
 2026-12-28 15:14,push,decide,0,"📰 ADANIENT news -0.01: NIFTY; SENSEX trade flat in afternoon deals; Gujarat Energy; Cyient DLM; Sona BLW; Axis Ba"
+2026-12-29 01:49,schedule,decide,0,"[decide] latest data is 2026-12-28 — NSE closed today (holiday). Skipping."

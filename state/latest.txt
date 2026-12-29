@@ -1,13 +1,12 @@
-📈 *NSE AI bot* — 2026-12-28
-Value ₹9,411  (today -0.98%, total -5.89% vs NIFTY +8.14%)
+📈 *NSE AI bot* — 2026-12-29
+Value ₹9,330  (today -0.86%, total -6.70% vs NIFTY +7.41%)
 Cash ₹853
 No trades today.
 Holding:
- • TMPV ×15  -5.7%
- • SHRIRAMFIN ×3  -7.0%
- • ADANIENT ×1  -14.1%
-Market mood: risk-ON ✅
-Skipped on bad news: AXISBANK
-📰 TMPV news +0.00: Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower.
-📰 SHRIRAMFIN news +0.07: Stock markets down in early trade dragged by banks, foreign fund outflows
-📰 ADANIENT news -0.01: NIFTY, SENSEX trade flat in afternoon deals; Gujarat Energy, Cyient DLM, Sona BLW, Axis Ba
+ • TMPV ×15  -6.3%
+ • SHRIRAMFIN ×3  -8.2%
+ • ADANIENT ×1  -14.9%
+Next review of picks: around 22 Jan
+📰 TMPV news +0.12: Tata Motors Passenger Vehicles Ltd Falls to 52-Week Low of Rs 246.05 as Sell-Off Deepens
+📰 SHRIRAMFIN news +0.04: Sensex Today | Stock Market Live: Sensex extends gains to over 300 pts, Nifty above 25,350
+📰 ADANIENT news +0.16: Sensex Today | Stock Market Live: Sensex extends gains to over 300 pts, Nifty above 25,350

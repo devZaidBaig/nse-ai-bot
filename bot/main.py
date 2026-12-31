@@ -12,7 +12,7 @@ import sys
 
 import pandas as pd
 
-from . import config, data, features, news, notify, report
+from . import config, data, etf, features, news, notify, report
 from .engine import step
 from .metrics import summarize
 from .portfolio import Portfolio
@@ -74,9 +74,21 @@ def run_decide(force: bool):
         except Exception as e:
             print(f"[news] skipped: {e}")
     panel = features.build(close, volume, bench, macro, gnews)
-    info = step(pf, panel, close, bench, today, {}, retrain_every_days=0, news=sentiment)
-    pf.save(STATE)
     px = close.loc[today].dropna()
+    shadow = None
+    if config.STRATEGY == "etf_mix":
+        # The stock AI keeps trading its own virtual account (started as a copy of the live account on the switch day)
+        if not config.SHADOW_STATE.exists() and STATE.exists():
+            config.SHADOW_STATE.write_text(STATE.read_text())
+        shadow = Portfolio.load(config.SHADOW_STATE)
+        shadow_info = step(shadow, panel, close, bench, today, {}, retrain_every_days=0, news=sentiment)
+        shadow.save(config.SHADOW_STATE)
+        info = _etf_step(pf, close, bench, today)
+        px = pd.concat([px, info.pop("etf_prices")])
+        info["shadow"] = shadow_info
+    else:
+        info = step(pf, panel, close, bench, today, {}, retrain_every_days=0, news=sentiment)
+    pf.save(STATE)
     (config.STATE_DIR / "last_prices.json").write_text(json.dumps(
         {"date": str(today.date()), "prices": {t: round(float(v), 2) for t, v in px.items()}}))
     if sentiment is not None:
@@ -84,6 +96,8 @@ def run_decide(force: bool):
             sentiment.sort_values("sentiment").reset_index(names="ticker").to_json(orient="records"))
 
     msg = _daily_message(pf, info, px, sentiment)
+    if shadow is not None:
+        msg += "\n" + _shadow_line(shadow, pf)
     if today.weekday() == config.WEEKLY_RECAP_WEEKDAY:
         msg += "\n\n" + _weekly_recap(pf)
     print(msg)
@@ -112,11 +126,15 @@ def _daily_message(pf, info, px, sentiment):
         for t, p in pf.positions.items():
             last = float(px.get(t, p["entry_price"]))
             L.append(f" • {t} ×{p['shares']}  {100 * (last / p['entry_price'] - 1):+.1f}%")
-    if pf.last_rebalance and not info["rebalanced"]:
+    if config.STRATEGY == "etf_mix":
+        nxt = etf.next_review(pf)
+        if nxt is not None:
+            L.append(f"Next quarterly rebalance check: around {nxt:%d %b}")
+    elif pf.last_rebalance and not info["rebalanced"]:
         nxt = pd.Timestamp(pf.last_rebalance) + pd.Timedelta(days=max(config.REBALANCE_DAYS - 3, 3))
         nxt += pd.Timedelta(days=(config.REBALANCE_WEEKDAY - nxt.weekday()) % 7)
         L.append(f"Next review of picks: around {nxt:%d %b}")
-    if info["rebalanced"]:
+    if info["rebalanced"] and "risk_on" in info:
         L.append(f"Market mood: {'risk-ON ✅' if info['risk_on'] else 'risk-OFF ⚠️ (investing less)'}")
         if info.get("veto"):
             L.append("Skipped on bad news: " + ", ".join(sorted(info["veto"])))
@@ -126,6 +144,34 @@ def _daily_message(pf, info, px, sentiment):
             s = sentiment.loc[t]
             L.append(f"📰 {t} news {s['sentiment']:+.2f}: {str(s['headline'])[:90]}")
     return "\n".join(L)
+
+
+def _etf_step(pf, close, bench, today):
+    """One decide run of the live ETF-mix account."""
+    ep = etf.load_prices()
+    if ep.index[-1].normalize() < today.normalize():
+        print(f"[etf] warning: latest ETF price is from {ep.index[-1].date()}")
+    prices = ep.iloc[-1].dropna()
+    # old stock positions (from the AI era) are valued and sold at today's stock prices
+    stock_px = close.loc[today].dropna()
+    allpx = pd.concat([stock_px[[t for t in pf.positions if t in stock_px.index]], prices])
+    n0 = len(pf.trades)
+    info = {"date": str(today.date()), "rebalanced": False, "stops": [], "news_exits": []}
+    if etf.is_due(pf, today):
+        etf.rebalance(pf, allpx, today)
+        info["rebalanced"] = True
+    pf.mark(allpx, today, bench[:today].iloc[-1])
+    info["new_trades"] = pf.trades[n0:]
+    info["etf_prices"] = prices
+    return info
+
+
+def _shadow_line(shadow, pf):
+    s0, s = config.STARTING_CAPITAL, shadow.equity[-1]["equity"]
+    since = shadow.equity[0]["date"] if shadow.equity else "?"
+    names = ", ".join(sorted(shadow.positions)) or "cash"
+    return (f"🤖 AI shadow (virtual, not traded): {_inr(s)}, {100 * (s / s0 - 1):+.1f}% since {since}, "
+            f"holding {names}")
 
 
 def _weekly_recap(pf):
@@ -210,7 +256,13 @@ def run_morning(force: bool):
         close, volume, bench, macro, gnews = data.load_all()
         panel = features.build(close, volume, bench, macro, gnews)
         last = panel.xs(close.index[-1], level="date")
-        for t in pf.positions:
+        watch = pf.positions
+        if config.STRATEGY == "etf_mix":
+            sh = Portfolio.load(config.SHADOW_STATE) if config.SHADOW_STATE.exists() else pf
+            watch = [t for t in sh.positions if t in last.index]
+            if watch:
+                L.append("AI shadow's stocks (virtual):")
+        for t in watch:
             if t in last.index and pd.notna(last.at[t, "n_tone_shock"]):
                 z, a = last.at[t, "n_tone_shock"], last.at[t, "n_attn"]
                 flag = " ⚠️" if z <= -2 else (" 👍" if z >= 2 else "")

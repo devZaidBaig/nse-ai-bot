@@ -22,7 +22,22 @@ UNIVERSE = [
 BENCHMARK = "^NSEI"                 # NIFTY 50 index
 HISTORY_YEARS = 8                   # price history to download (more history = more to learn from)
 
-# ---- Strategy ----
+# ---- Live strategy (chosen in state/strategy_research.md, 31 Dec 2026) ----
+# "etf_mix": a fixed mix of cheap index ETFs, rebalanced quarterly — the only approach that beat NIFTY
+#            in all three test eras (2013-19, 2020-24, 2025-26). The stock-picking AI keeps running as a
+#            SHADOW on its own virtual account (state/shadow_ai.json) so it can prove itself.
+# "ai":      the stock-picking AI trades the live account (the setup used until 31 Dec 2026).
+STRATEGY = "etf_mix"
+ETF_MIX = {"NIFTYBEES": 0.50,    # NIFTY 50
+           "JUNIORBEES": 0.20,   # NIFTY Next 50
+           "GOLDBEES": 0.15,     # gold
+           "MON100": 0.15}       # Nasdaq-100 (can trade at a premium to its NAV when overseas-investment limits bind)
+ETF_REBALANCE_DAYS = 91          # quarterly check (calendar days)
+ETF_DRIFT_BAND = 0.25            # only resize a holding that is >25% away from its target (saves fees)
+ETF_MIN_TRADE = 0.03             # ...and only if the trade is worth >3% of the account
+SHADOW_STATE = STATE_DIR / "shadow_ai.json"
+
+# ---- Stock-picking AI (live until 31 Dec 2026; now the shadow) ----
 TOP_N = 3                           # number of stocks to hold (small account → few, affordable picks)
 REBALANCE_WEEKDAY = 4               # 0=Mon ... 4=Fri; re-rank & rebalance on this weekday
 REBALANCE_DAYS = 28                 # rebalance every 4 weeks (weekly churned fees away — see state/research.md)

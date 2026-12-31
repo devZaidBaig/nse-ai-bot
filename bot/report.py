@@ -49,8 +49,9 @@ const nifty=eq.length>1?(last.benchmark/eq[0].benchmark-1)*100:0,ret=(last.equit
 document.getElementById('sub').textContent=eq.length?`Paper trading since ${eq[0].date} · last update ${last.date}`:'Waiting for the first scheduled run.';
 kpi('kpis',[['Equity',inr(last.equity)],['Return since start',pct(ret),cls(ret)],['NIFTY over same period',pct(nifty),cls(nifty)],['Cash',inr(last.cash)],['Open positions',Object.keys(pf.positions||{}).length],['Trades',(pf.trades||[]).length]]);
 chart('live',eq);
+const SH=D.shadow;if(SH&&SH.equity&&SH.equity.length){const se=SH.equity[SH.equity.length-1].equity,sr=(se/start-1)*100;document.getElementById('kpis').insertAdjacentHTML('beforeend',`<div class="k"><span>🤖 AI shadow (virtual, since ${SH.equity[0].date})</span><b class="${cls(sr)}">${inr(se)} · ${pct(sr)}</b></div>`)}
 const H=Object.entries(pf.positions||{});
-document.getElementById('hold').innerHTML='<tr><th>Stock</th><th>Shares</th><th>Avg cost</th><th>Last</th><th>Value</th><th>P&L</th><th>Since</th></tr>'+(H.length?H.map(([t,p])=>{const l=px[t]||p.entry_price,r=(l/p.entry_price-1)*100;return `<tr><td>${t}</td><td>${p.shares}</td><td>${inr(p.entry_price)}</td><td>${inr(l)}</td><td>${inr(l*p.shares)}</td><td class="${cls(r)}">${pct(r)}</td><td>${p.entry_date}</td></tr>`}).join(''):'<tr><td colspan="7">No positions</td></tr>');
+document.getElementById('hold').innerHTML='<tr><th>Holding</th><th>Units</th><th>Avg cost</th><th>Last</th><th>Value</th><th>P&L</th><th>Since</th></tr>'+(H.length?H.map(([t,p])=>{const l=px[t]||p.entry_price,r=(l/p.entry_price-1)*100;return `<tr><td>${t}</td><td>${p.shares}</td><td>${inr(p.entry_price)}</td><td>${inr(l)}</td><td>${inr(l*p.shares)}</td><td class="${cls(r)}">${pct(r)}</td><td>${p.entry_date}</td></tr>`}).join(''):'<tr><td colspan="7">No positions</td></tr>');
 const T=(pf.trades||[]).slice(-25).reverse();
 document.getElementById('trades').innerHTML='<tr><th>Date</th><th>Side</th><th>Stock</th><th>Shares</th><th>Price</th><th>P&L</th><th>Reason</th></tr>'+(T.length?T.map(t=>`<tr><td>${t.date}</td><td>${t.side}</td><td>${t.ticker}</td><td>${t.shares}</td><td>${inr(t.price)}</td><td class="${cls(t.pnl)}">${t.side==='SELL'?inr(t.pnl):'—'}</td><td>${t.reason}</td></tr>`).join(''):'<tr><td colspan="7">No trades yet</td></tr>');
 const N=(D.news||[]).filter(n=>n.count>0);const NN=N.slice(0,6).concat(N.length>6?N.slice(-6).reverse():[]);
@@ -71,6 +72,7 @@ def build():
         "prices": _read("last_prices.json"),
         "backtest": _read("backtest.json"),
         "news": _read("news_today.json"),
+        "shadow": _read("shadow_ai.json"),
     }
     config.DOCS_DIR.mkdir(parents=True, exist_ok=True)
     html = TEMPLATE.replace("__DATA__", json.dumps(d).replace("</", "<\\/"))

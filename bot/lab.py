@@ -35,6 +35,9 @@ def main(argv=None):
     elif cmd == "export":          # dump raw price history to state/data/prices/ for offline research
         from . import export
         export.main()
+    elif cmd == "etfcheck":        # verify live ETF prices download (no trades)
+        from . import etf
+        print(etf.load_prices().tail(3))
     elif cmd == "train":
         from . import train
         train.main(argv[1:])

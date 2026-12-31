@@ -6,6 +6,16 @@ It uses **live prices and news**, runs **in the cloud on GitHub Actions** (your 
 
 > ⚠️ Paper trading only. No real orders are placed and no broker is connected. Not investment advice.
 
+## 🔄 Strategy change — 31 Dec 2026
+
+The stock-picking AI lost **−8.4%** in its first two months while NIFTY made **+6.9%**. Tests showed it has no measurable edge, and neither did simple stock factors in 2025–26.
+The live account now holds a **fixed ETF mix**: 50% NIFTYBEES, 20% JUNIORBEES, 15% GOLDBEES and 15% MON100, checked quarterly. It was the only approach that beat NIFTY in all three test eras (2013–19, 2020–24, 2025–26), with about half the drawdowns.
+The AI keeps running as a **shadow** on a virtual account (`state/shadow_ai.json`), shown in every daily update and on the dashboard.
+Full evidence: [`state/strategy_research.md`](state/strategy_research.md). Re-run the comparison with `python -m bot.lab export` (in the cloud) and then `python -m bot.strategy_lab`.
+To go back to the AI trading live, set `STRATEGY = "ai"` in `bot/config.py`.
+
+The sections below describe the AI, which now runs as the shadow.
+
 ## What it does each trading day (IST)
 
 | Time | Run | What happens |

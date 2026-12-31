@@ -32,6 +32,9 @@ def main(argv=None):
         missing = [k for k in allk[i::n] if not (gdelt.CACHE / f"{k.replace('&', 'and')}.csv").exists()]
         if missing:
             gdelt.update(keys=missing, max_minutes=60)
+    elif cmd == "export":          # dump raw price history to state/data/prices/ for offline research
+        from . import export
+        export.main()
     elif cmd == "train":
         from . import train
         train.main(argv[1:])

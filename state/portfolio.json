@@ -1,23 +1,29 @@
 {
- "cash": 853.4910521728516,
+ "cash": 346.65498218917855,
  "positions": {
-  "TMPV": {
-   "shares": 15,
-   "entry_price": 262.6333312988281,
-   "entry_date": "2026-11-02",
-   "peak": 272.3999938964844
+  "NIFTYBEES": {
+   "shares": 16,
+   "entry_price": 288.0299987792969,
+   "entry_date": "2026-12-31",
+   "peak": 288.0299987792969
   },
-  "SHRIRAMFIN": {
-   "shares": 3,
-   "entry_price": 924.0,
-   "entry_date": "2026-11-27",
-   "peak": 924.0
+  "JUNIORBEES": {
+   "shares": 2,
+   "entry_price": 774.7999877929688,
+   "entry_date": "2026-12-31",
+   "peak": 774.7999877929688
   },
-  "ADANIENT": {
-   "shares": 1,
-   "entry_price": 2632.699951171875,
-   "entry_date": "2026-11-27",
-   "peak": 2632.699951171875
+  "GOLDBEES": {
+   "shares": 13,
+   "entry_price": 101.45999908447266,
+   "entry_date": "2026-12-31",
+   "peak": 101.45999908447266
+  },
+  "MON100": {
+   "shares": 5,
+   "entry_price": 275.4700012207031,
+   "entry_date": "2026-12-31",
+   "peak": 275.4700012207031
   }
  },
  "trades": [
@@ -130,6 +136,76 @@
    "fees": 0.88,
    "pnl": 0.0,
    "reason": "use spare cash"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "TMPV",
+   "side": "SELL",
+   "shares": 15,
+   "price": 244.75,
+   "fees": 21.03,
+   "pnl": -289.28,
+   "reason": "switch to ETF mix"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "SHRIRAMFIN",
+   "side": "SELL",
+   "shares": 3,
+   "price": 837.05,
+   "fees": 19.23,
+   "pnl": -280.08,
+   "reason": "switch to ETF mix"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "ADANIENT",
+   "side": "SELL",
+   "shares": 1,
+   "price": 2239.3,
+   "fees": 18.81,
+   "pnl": -412.21,
+   "reason": "switch to ETF mix"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "NIFTYBEES",
+   "side": "BUY",
+   "shares": 16,
+   "price": 288.03,
+   "fees": 7.83,
+   "pnl": 0.0,
+   "reason": "ETF mix target"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "JUNIORBEES",
+   "side": "BUY",
+   "shares": 2,
+   "price": 774.8,
+   "fees": 2.63,
+   "pnl": 0.0,
+   "reason": "ETF mix target"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "GOLDBEES",
+   "side": "BUY",
+   "shares": 13,
+   "price": 101.46,
+   "fees": 2.24,
+   "pnl": 0.0,
+   "reason": "ETF mix target"
+  },
+  {
+   "date": "2026-12-31",
+   "ticker": "MON100",
+   "side": "BUY",
+   "shares": 5,
+   "price": 275.47,
+   "fees": 2.34,
+   "pnl": 0.0,
+   "reason": "ETF mix target"
   }
  ],
  "equity": [
@@ -390,8 +466,14 @@
    "equity": 9159.04,
    "cash": 853.49,
    "benchmark": 25052.1
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 9201.06,
+   "cash": 346.65,
+   "benchmark": 25246.25
   }
  ],
- "last_run": "2026-12-30",
- "last_rebalance": "2026-12-28"
+ "last_run": "2026-12-31",
+ "last_rebalance": "2026-12-31"
 }

@@ -1,5 +1,6 @@
-[export] 50/50 ok; missing: []
-[export] 32/34 ok; missing: ['MID150BEES', 'SETFNIF50']
-[export] 7/7 ok; missing: []
-[export] done: ['etf_index_close.csv', 'etf_index_volume.csv', 'macro_close.csv', 'stocks_close.csv', 'stocks_volume.csv']
-exit=0 cmd=export at 2026-12-31 14:06
+              GOLDBEES  JUNIORBEES      MON100   NIFTYBEES
+Date                                                      
+2026-12-28  102.110001  774.219971  280.760010  288.940002
+2026-12-29  102.519997  772.309998  281.839996  287.339996
+2026-12-31  101.480003  770.880005  275.809998  287.489990
+exit=0 cmd=etfcheck at 2026-12-31 14:15

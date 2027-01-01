@@ -1,2 +1,3 @@
-🌅 *NSE AI bot* — morning news check 31 Dec
- • ADANIENT: news tone -0.2σ vs its normal, attention -1.3
+🌅 *NSE AI bot* — morning news check 01 Jan
+AI shadow's stocks (virtual):
+ • ADANIENT: news tone -0.2σ vs its normal, attention -1.2

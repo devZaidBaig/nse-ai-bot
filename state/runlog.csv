@@ -168,3 +168,4 @@ time_ist,trigger,mode,exit_code,last_line
 2026-12-31 23:04,schedule,decide,0,"[decide] already ran for 2026-12-31. Skipping."
 2026-12-31 23:42,schedule,decide,0,"[decide] already ran for 2026-12-31. Skipping."
 2027-01-01 15:14,push,decide,0,"🗓️ *Weekly recap*: -2.64% this week; 7 trades. All-time: 5 closed trades; 40% winners; fees ₹130."
+2027-01-01 23:12,schedule,decide,0,"[decide] already ran for 2027-01-01. Skipping."

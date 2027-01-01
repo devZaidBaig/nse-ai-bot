@@ -1,18 +1,13 @@
-📈 *NSE AI bot* — 2026-12-31
-Value ₹9,201  (today +0.46%, total -7.99% vs NIFTY +7.70%)
+📈 *NSE AI bot* — 2027-01-01
+Value ₹9,253  (today +0.56%, total -7.47% vs NIFTY +7.93%)
 Cash ₹347
-Trades:
- • SELL 15 TMPV @ ₹244.75 (switch to ETF mix, P&L ₹-289)
- • SELL 3 SHRIRAMFIN @ ₹837.05 (switch to ETF mix, P&L ₹-280)
- • SELL 1 ADANIENT @ ₹2,239.30 (switch to ETF mix, P&L ₹-412)
- • BUY 16 NIFTYBEES @ ₹288.03 (ETF mix target)
- • BUY 2 JUNIORBEES @ ₹774.80 (ETF mix target)
- • BUY 13 GOLDBEES @ ₹101.46 (ETF mix target)
- • BUY 5 MON100 @ ₹275.47 (ETF mix target)
+No trades today.
 Holding:
- • NIFTYBEES ×16  +0.0%
- • JUNIORBEES ×2  +0.0%
- • GOLDBEES ×13  +0.0%
- • MON100 ×5  +0.0%
+ • NIFTYBEES ×16  +0.4%
+ • JUNIORBEES ×2  -0.1%
+ • GOLDBEES ×13  +0.2%
+ • MON100 ×5  +2.3%
 Next quarterly rebalance check: around 01 Apr
-🤖 AI shadow (virtual, not traded): ₹9,275, -7.2% since 2026-11-02, holding ADANIENT, SHRIRAMFIN, TMPV
+🤖 AI shadow (virtual, not traded): ₹9,381, -6.2% since 2026-11-02, holding ADANIENT, SHRIRAMFIN, TMPV
+
+🗓️ *Weekly recap*: -2.64% this week, 7 trades. All-time: 5 closed trades, 40% winners, fees ₹130.

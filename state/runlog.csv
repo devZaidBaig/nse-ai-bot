@@ -170,3 +170,4 @@ time_ist,trigger,mode,exit_code,last_line
 2027-01-01 15:14,push,decide,0,"🗓️ *Weekly recap*: -2.64% this week; 7 trades. All-time: 5 closed trades; 40% winners; fees ₹130."
 2027-01-01 23:12,schedule,decide,0,"[decide] already ran for 2027-01-01. Skipping."
 2027-01-01 23:18,schedule,decide,0,"[decide] already ran for 2027-01-01. Skipping."
+2027-01-02 00:02,schedule,decide,0,"[decide] latest data is 2027-01-01 — NSE closed today (holiday). Skipping."

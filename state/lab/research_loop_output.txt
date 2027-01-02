@@ -1,0 +1,146 @@
+
+1 Failed download:
+['M&M.NS']: OperationalError('database is locked')
+[intraday] saved 60 new day(s); 60 recorded (2026-10-06 → 2027-01-01)
+$SETFNIF50.NS: No data found, symbol may be delisted
+
+1 Failed download:
+['SETFNIF50.NS']: No data found, symbol may be delisted
+[export] 50/50 ok; missing: []
+[export] 32/34 ok; missing: ['MID150BEES', 'SETFNIF50']
+[export] 7/7 ok; missing: []
+[export] done: ['etf_index_close.csv', 'etf_index_volume.csv', 'macro_close.csv', 'stocks_close.csv', 'stocks_volume.csv']
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 3/8 in 90s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 4/8 in 120s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 5/8 in 150s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 6/8 in 180s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 7/8 in 180s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 8/8 in 180s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] W_INDIA_ECON: 3241 days (2018-01-01 → 2027-01-02)
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] W_RBI: 3241 days (2018-01-01 → 2027-01-02)
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] W_INDIA_MKT: 3241 days (2018-01-01 → 2027-01-02)
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 3/8 in 90s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 4/8 in 120s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 5/8 in 150s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 6/8 in 180s
+[gdelt] W_FED: 3241 days (2018-01-01 → 2027-01-02)
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 3/8 in 90s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 4/8 in 120s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 1/8 in 30s
+[gdelt] HTTPError (HTTP Error 429: Too Many Requests); retry 2/8 in 60s
+[gdelt] W_OIL: 3241 days (2018-01-01 → 2027-01-02)
+[gdelt] time budget reached; remaining keys next run
+[zoo] ETF mix 50/20/15/15 (live benchmark): end ₹61,559, 14 trades
+[zoo] Buy & hold NIFTYBEES: end ₹47,586, 1 trades
+[zoo] Buy & hold JUNIORBEES: end ₹61,299, 1 trades
+[zoo] Buy & hold GOLDBEES: end ₹34,843, 1 trades
+[zoo] Buy & hold MON100: end ₹188,537, 1 trades
+[zoo] Buy & hold BANKBEES: end ₹50,292, 1 trades
+[zoo] Static 40/20/20/20: end ₹67,242, 13 trades
+[zoo] Static 60 Nifty / 40 Gold: end ₹42,534, 3 trades
+[zoo] Static 25×4 equal weight: end ₹75,369, 15 trades
+[zoo] Static 70 Nifty / 30 Nasdaq: end ₹71,488, 7 trades
+[zoo] Inverse-vol risk parity (4 ETFs): end ₹67,771, 67 trades
+[zoo] Vol-target 10% on ETF mix: end ₹48,360, 76 trades
+[zoo] Vol-target 14% on ETF mix: end ₹53,739, 30 trades
+[zoo] Trend: each ETF above 200-day avg: end ₹27,455, 463 trades
+[zoo] Trend: each ETF above 100-day avg: end ₹31,877, 557 trades
+[zoo] Trend: NIFTY 50/200 golden cross: end ₹22,218, 21 trades
+[zoo] Trend: NIFTY 50/200 cross, else gold: end ₹26,767, 41 trades
+[zoo] Trend: NIFTY Donchian 55/20 breakout: end ₹20,588, 90 trades
+[zoo] Trend: 12-month time-series momentum: end ₹28,850, 99 trades
+[zoo] Trend: 6-month time-series momentum: end ₹43,447, 116 trades
+[zoo] Dual momentum 4 ETFs top-2, 3m: end ₹65,107, 167 trades
+[zoo] Dual momentum 4 ETFs top-2, 6m: end ₹70,037, 129 trades
+[zoo] Dual momentum 4 ETFs top-2, 12m: end ₹49,364, 92 trades
+[zoo] Dual momentum 4 ETFs top-1, 3-6-12m: end ₹40,397, 79 trades
+[zoo] Dual momentum 4 ETFs top-3, 3-6-12m: end ₹62,521, 127 trades
+[zoo] Sector/asset rotation 7 ETFs top-2, 6m: end ₹54,013, 182 trades
+[zoo] Sector/asset rotation 7 ETFs top-3, 3m: end ₹45,668, 294 trades
+[zoo] Mean-rev: NIFTY RSI(2) dip in uptrend: end ₹13,804, 239 trades
+[zoo] Mean-rev: RSI(2) dip, else ETF mix: end ₹21,645, 964 trades
+[zoo] Mean-rev: NIFTY Bollinger(20,2) dip: end ₹18,774, 105 trades
+[zoo] Calendar: turn-of-month (last 3 + first 3 days): end ₹19,590, 337 trades
+[zoo] Calendar: turn-of-month, else gold: end ₹7,044, 673 trades
+[zoo] Calendar: sell in May (May–Oct half gold): end ₹26,710, 121 trades
+[zoo] Regime: India VIX > 80th pct → 30% gold: end ₹25,050, 599 trades
+[zoo] Regime: rupee fell >2.5% in a month → defensive: end ₹43,206, 448 trades
+[zoo] Regime: crude +20% in a month → defensive: end ₹46,861, 254 trades
+[zoo] Regime: S&P 500 below 200-day → defensive: end ₹53,045, 353 trades
+[zoo] Regime: NIFTY below 200-day → 40% mix: end ₹34,949, 523 trades
+[zoo] News: world+India tone very bad (avg z<-1.5) → defensive: end ₹65,097, 61 trades
+[zoo] News: world+India tone bad (avg z<-1) → defensive: end ₹56,922, 97 trades
+[zoo] News: Conflict tone z<-2 → defensive: end ₹60,773, 91 trades
+[zoo] News: Recession tone z<-2 → defensive: end ₹63,679, 19 trades
+[zoo] News: India_Econ tone z<-2 → defensive: end ₹58,478, 56 trades
+[zoo] News: Tariff tone z<-2 → defensive: end ₹56,642, 67 trades
+[zoo] News: Oil tone z<-2 → defensive: end ₹57,194, 100 trades
+[zoo] News: Rbi tone z<-2 → defensive: end ₹66,074, 40 trades
+[zoo] News: world tone good (avg z>1) → 100% equity: end ₹60,133, 105 trades
+[zoo] ML: walk-forward boosted allocator (price+macro): end ₹56,459, 194 trades
+[zoo] ML: walk-forward boosted allocator (price+macro+news): end ₹61,948, 127 trades
+[zoo] Stocks: momentum 6 (NSE method): end ₹35,391, 326 trades
+[zoo] Stocks: low-vol 6: end ₹17,625, 158 trades
+[zoo] Stocks: low-vol+momentum 6: end ₹33,355, 309 trades
+[zoo] Stocks: short-term reversal 6: end ₹22,172, 849 trades
+[zoo] Stocks: near 52-week high 6: end ₹34,903, 568 trades
+[zoo] Stocks: improving news tone 6 (GDELT): end ₹28,668, 695 trades
+[zoo] Core-satellite: 60% mix + 40% low-vol+mom stocks: end ₹26,051, 203 trades
+# Strategy zoo — 2027-01-02
+
+55 delivery strategies tested against the live ETF mix under one fixed protocol (see the top of `bot/strategy_zoo.py`). Design period ≤ 2022-12-31; holdout 2023-01-01 → latest. ₹10,000, whole shares, Indian costs, signals from the previous close.
+
+**ETF mix (benchmark):** design CAGR +12.9%, Sharpe 1.13, worst drawdown -27.0% · holdout CAGR +16.1%, Sharpe 1.48, worst drawdown -12.1%.
+
+## Decision: nothing passed — the ETF mix stays live
+
+None of the 5 strategies chosen on design years beat the ETF mix on the holdout with t ≥ 2 (after costs, without a much deeper drawdown).
+
+For scale: across all 55 strategies, 3 cleared t ≥ 2 on the holdout. With this many tries, about 1 would do that by pure luck, which is why only the pre-selected five count.
+
+## The 5 chosen on design years only
+
+| Strategy | Design excess/yr · IR | Holdout CAGR | Holdout excess/yr | t | Holdout worst DD | Pass |
+|---|---|---|---|---|---|---|
+| Stocks: near 52-week high 6 | +21.6% · 1.27 | +8.8% | -8.1% | -1.21 | -17.5% | ❌ |
+| Stocks: low-vol+momentum 6 | +16.1% · 1.00 | +11.1% | -5.8% | -0.83 | -21.9% | ❌ |
+| Stocks: momentum 6 (NSE method) | +11.7% · 0.72 | +15.6% | -1.3% | -0.01 | -26.9% | ❌ |
+| News: Recession tone z<-2 → defensive | +0.5% · 0.54 | +15.8% | -0.3% | -0.61 | -12.1% | ❌ |
+[intraday] Opening-range breakout (15 min): ₹-787 over 60 days, 300 trades
+[intraday] VWAP reversion (±1% after 10:30): ₹-584 over 60 days, 297 trades
+[intraday] Gap fade (>1% gap): ₹-1,034 over 60 days, 231 trades
+[intraday] Gap and go (>1% gap that holds): ₹+474 over 60 days, 153 trades
+[intraday] Late-day momentum (≥1% by 14:00): ₹-490 over 60 days, 300 trades
+[intraday] NIFTYBEES first-half-hour momentum: ₹-481 over 60 days, 34 trades
+[intraday] NIFTYBEES opening-range breakout: ₹-239 over 60 days, 60 trades
+# Intraday lab — 2027-01-02
+
+60 recorded trading days (2026-10-06 → 2027-01-01). Design = first half, test = second half. ₹10,000 split across up to 5 trades a day, no leverage, Indian intraday costs (see `bot/intraday.py`).
+
+**Verdict:** too little history to decide anything — 60 of the 250 days needed. Numbers below are for watching only.
+
+| Strategy | Design: ₹ P&L · avg/day · t | Test: ₹ P&L · avg/day · t | Trades (all) | Winning days | Worst day |
+|---|---|---|---|---|---|
+| Opening-range breakout (15 min) | ₹-571 · -0.19% · -2.31 | ₹-216 · -0.07% · -1.11 | 300 | 35% | ₹-99 |
+| VWAP reversion (±1% after 10:30) | ₹-506 · -0.17% · -2.37 | ₹-78 · -0.03% · -0.70 | 297 | 42% | ₹-124 |
+| Gap fade (>1% gap) | ₹-591 · -0.20% · -1.18 | ₹-443 · -0.15% · -1.49 | 231 | 43% | ₹-360 |
+| Gap and go (>1% gap that holds) | ₹+236 · +0.08% · +0.39 | ₹+238 · +0.08% · +0.51 | 153 | 56% | ₹-227 |
+| Late-day momentum (≥1% by 14:00) | ₹-253 · -0.08% · -3.07 | ₹-237 · -0.08% · -2.40 | 300 | 28% | ₹-57 |
+| NIFTYBEES first-half-hour momentum | ₹-284 · -0.09% · -3.64 | ₹-197 · -0.07% · -3.33 | 34 | 18% | ₹-53 |
+| NIFTYBEES opening-range breakout | ₹+5 · +0.00% · +0.02 | ₹-244 · -0.08% · -0.91 | 60 | 43% | ₹-90 |
+
+Intraday trading is where most retail traders lose money: SEBI's 2023 study found about 7 in 10 individual intraday traders lost money in FY2023. Costs and slippage matter more than the signal.
+task=all at 2027-01-02 15:10

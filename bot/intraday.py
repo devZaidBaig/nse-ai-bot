@@ -42,11 +42,25 @@ def _download(period="60d"):
     syms = [f"{t}.NS" for t in TICKERS] + INDEX
     raw = yf.download(syms, period=period, interval="5m", auto_adjust=False, progress=False,
                       group_by="ticker", threads=True, prepost=False)
+    have = set(raw.columns.get_level_values(0)) if len(raw) else set()
+    missing = [s for s in syms if s not in have or raw[s]["Close"].notna().sum() == 0]
+    extra = {}
+    for s in missing:          # yfinance's threaded download sometimes drops a ticker ("database is locked")
+        try:
+            one = yf.download(s, period=period, interval="5m", auto_adjust=False, progress=False, threads=False)
+            if len(one):
+                one.columns = one.columns.get_level_values(0) if isinstance(one.columns, pd.MultiIndex) else one.columns
+                extra[s] = one
+        except Exception as e:
+            print(f"[intraday] {s}: {e}")
     frames = []
     for s in syms:
-        if s not in raw.columns.get_level_values(0):
+        if s in extra:
+            d = extra[s].dropna(subset=["Open", "Close"]).copy()
+        elif s in have:
+            d = raw[s].dropna(subset=["Open", "Close"]).copy()
+        else:
             continue
-        d = raw[s].dropna(subset=["Open", "Close"]).copy()
         if d.empty:
             continue
         idx = pd.to_datetime(d.index)

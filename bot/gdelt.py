@@ -51,6 +51,19 @@ WORLD_QUERIES = {
     "W_RECESSION": 'recession',
     "W_TARIFF": 'tariffs',
     "W_CONFLICT": '(war OR "military strike")',
+    # added 2 Jan 2027: politics, geopolitics and more global macro
+    "W_INDIA_POLITICS": '("Modi government" OR "Lok Sabha" OR "Indian government")',
+    "W_INDIA_ELECTION": '("Election Commission of India" OR "assembly elections" OR "Lok Sabha elections")',
+    "W_INDIA_BUDGET": '("Union Budget" OR "Nirmala Sitharaman")',
+    "W_INDIA_BORDER": '("India Pakistan" OR "India China border" OR "Line of Control")',
+    "W_MONSOON": 'monsoon',
+    "W_INFLATION": 'inflation',
+    "W_CHINA_ECON": '("Chinese economy" OR "China economy")',
+    "W_US_POLITICS": '("White House" OR "US Congress")',
+    "W_SANCTIONS": 'sanctions',
+    "W_BANK_CRISIS": '("banking crisis" OR "bank collapse" OR "bank run")',
+    "W_PANDEMIC": '(pandemic OR epidemic OR outbreak)',
+    "W_FOREIGN_FLOWS": '("foreign portfolio investors" OR "foreign institutional investors" OR "FPI outflows")',
 }
 
 
@@ -100,7 +113,9 @@ def update(keys=None, start="2018-01-01", chunk_years=10, max_minutes=None):
             if not f.exists():
                 return 0
             return 1 if pd.read_csv(f)["vol"].isna().mean() > 0.5 else 2
-        keys = sorted(allq, key=_need)
+        # world/India topics first among equals: they drive the morning "news mood", and a time budget
+        # used to run out on the 50 company series before reaching them (world news went stale in Nov 2026)
+        keys = sorted(allq, key=lambda k: (_need(k), 0 if k in WORLD_QUERIES else 1))
     today = pd.Timestamp.now(tz="Asia/Kolkata").normalize().tz_localize(None)
     t0 = time.time()
     for key in keys:

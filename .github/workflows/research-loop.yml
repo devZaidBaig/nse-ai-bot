@@ -1,0 +1,81 @@
+name: Research loop
+
+# Keeps the research going without touching the live paper account:
+#  * after every Trade run (and a daily backup), save complete days of 5-minute candles
+#  * every Saturday, refresh prices + world news, re-run the delivery strategy zoo and the intraday lab
+# Results: state/zoo_report.md, state/intraday_report.md. Nothing here changes what the bot trades.
+
+on:
+  workflow_run:
+    workflows: ["Trade"]
+    types: [completed]
+  schedule:
+    - cron: "17 11 * * 1-5"    # 16:47 IST weekdays: intraday recorder backup
+    - cron: "41 4 * * 6"       # 10:11 IST Saturday: full research loop
+  push:
+    branches: [main]
+    paths: ["research-request.txt"]   # first word: record | zoo | intraday-lab | all
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "record | zoo | intraday-lab | all"
+        default: "all"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-loop-${{ github.event_name == 'workflow_run' && 'record' || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Pick task
+        id: t
+        run: |
+          case "${{ github.event_name }}/${{ github.event.schedule }}" in
+            workflow_run/*|"schedule/17 11 * * 1-5") T=record ;;
+            "schedule/41 4 * * 6") T=all ;;
+            workflow_dispatch/*) T="${{ inputs.task }}" ;;
+            push/*) T=REQ ;;
+          esac
+          echo "task=$T" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run
+        run: |
+          T="${{ steps.t.outputs.task }}"; [ "$T" = "REQ" ] && T=$(head -1 research-request.txt | awk '{print $1}')
+          mkdir -p state/lab
+          set +e
+          {
+            case "$T" in
+              record)       python -m bot.lab intraday-record ;;
+              zoo)          python -m bot.lab zoo ;;
+              intraday-lab) python -m bot.lab intraday-record; python -m bot.lab intraday-lab ;;
+              all)          python -m bot.lab intraday-record; python -m bot.lab zoo; python -m bot.lab intraday-lab ;;
+              *) echo "unknown task $T" ;;
+            esac
+          } 2>&1 | tee state/lab/research_loop_output.txt
+          echo "task=$T at $(TZ=Asia/Kolkata date '+%F %H:%M')" >> state/lab/research_loop_output.txt
+          exit 0
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "nse-ai-bot"
+          git config user.email "nse-ai-bot@users.noreply.github.com"
+          for p in state/data/intraday state/zoo_report.md state/zoo_results.json state/intraday_report.md \
+                   state/intraday_results.json state/data/prices state/data/gdelt state/lab/research_loop_output.txt; do
+            if [ -e "$p" ]; then git add "$p"; fi
+          done
+          git diff --cached --quiet && exit 0
+          git commit -m "research ${{ steps.t.outputs.task }} $(TZ=Asia/Kolkata date '+%F %H:%M')"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((RANDOM % 20 + 5)); done

@@ -3,6 +3,9 @@
     probe                 check GDELT history range
     gdelt [minutes]       backfill/refresh GDELT news cache (default 100-minute budget)
     train                 full statistical training run (see bot/train.py)
+    zoo [--offline]       delivery strategy zoo vs the ETF mix (see bot/strategy_zoo.py)
+    intraday-record       save complete days of 5-minute candles (see bot/intraday.py)
+    intraday-lab          test intraday strategies on the recorded candles
 """
 import sys
 
@@ -38,6 +41,21 @@ def main(argv=None):
     elif cmd == "etfcheck":        # verify live ETF prices download (no trades)
         from . import etf
         print(etf.load_prices().tail(3))
+    elif cmd == "zoo":             # refresh prices + world news, then run the delivery strategy zoo
+        from . import export, gdelt, strategy_zoo
+        if "--offline" not in argv:
+            export.main()
+            try:
+                gdelt.update(keys=list(gdelt.WORLD_QUERIES), max_minutes=40)
+            except Exception as e:      # news refresh is best-effort; the zoo still runs on cached news
+                print("[lab] world-news refresh failed:", e)
+        strategy_zoo.main()
+    elif cmd == "intraday-record":
+        from . import intraday
+        intraday.record()
+    elif cmd == "intraday-lab":
+        from . import intraday
+        intraday.lab()
     elif cmd == "train":
         from . import train
         train.main(argv[1:])
